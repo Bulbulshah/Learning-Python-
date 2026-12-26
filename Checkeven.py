@@ -7,3 +7,11 @@ with open ("numbers.txt" , "r") as f:
             count += 1
 
     print(" Count of Even Numbers Are " , count)
+
+
+n = int(input (" Enter any number"))
+fact = 1
+for i in range(1 , n+1):
+    fact *= i
+
+print(fact)
