@@ -1,7 +1,20 @@
 class Student:
-    Name = "bulbul Shah"
-    Roll_Num = 2152608
+    college_name = " Punjab Group Of Colleges " # Class Attribute 
 
-S1 =Student 
-print("Student Name is: " ,S1.Name)
-print("Student Roll Number  is: " ,S1.Roll_Num)
+    def __init__(self , Fullname , age , Marks):
+        self.Fullname = Fullname  #Object Attribute
+        self.age = age
+        self.Marks = Marks
+    print(" Adding Students : ")
+
+S1 =Student("Bulbul Shah" , 21 , 95)
+S2 = Student(" Mudasir Ali ", 18 , 85)
+print(" Student Full Name is: " ,S1.Fullname)
+print("Student Mark is:" ,S1.Marks)
+print("Student Age  is:", S1.age)
+print("College Name is: " , S1.college_name)
+
+print(" Student Full Name is: " ,S2.Fullname)
+print("Student Mark is:" ,S2.Marks)
+print("Student Age  is:", S2.age)
+print("College Name is: " , S2.college_name)
